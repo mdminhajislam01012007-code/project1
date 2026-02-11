@@ -1,0 +1,252 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+}
+.div-continar{
+  text-align: center;
+}
+.btn{
+  padding: 14px 18px 14px 18px;
+  color: rgba(255, 255, 255, 1);
+font-family: Work Sans;
+font-size: 12px;
+font-weight: 600;
+line-height: 16px;
+letter-spacing: 0%;
+text-align: center;
+border-radius: 8px;
+background: rgba(82, 195, 3, 1);
+border: none;
+cursor: pointer;
+}
+.btn:hover{
+  color:#ffffff;
+  background-color: #ff6b6b;
+  transition: 0.3s;
+}
+#hero{
+background:url("../assets/hero-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 615px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-content{
+  width: 685px;
+  /* margin-left: auto;
+  margin-right: auto; */
+  /* margin: 0 auto; */
+}
+#hero .hero-content .subtitle{
+  opacity: 0.8;
+  color: rgba(255, 255, 255, 1);
+font-family: Work Sans;
+font-size: 20px;
+font-weight: 600;
+line-height: 38px;
+letter-spacing: 0%;
+text-align: center;
+margin-bottom: 8px;
+}
+#hero .hero-content .hed{
+color: rgba(255, 255, 255, 1);
+font-family: Work Sans;
+font-size: 38px;
+font-weight: 700;
+line-height: 50px;
+letter-spacing: 0%;
+text-align: center;
+margin-bottom: 14px;
+}
+#hero .hero-content .discription{
+  opacity: 0.7;
+  color: rgba(255, 255, 255, 1);
+font-family: Work Sans;
+font-size: 14px;
+font-weight: 500;
+line-height: 16px;
+letter-spacing: 0%;
+text-align: center;
+margin-bottom: 17px;
+
+}
+
+#cardbox{
+  width: 884px;
+  margin: 100px auto;
+  font-family: Work Sans;
+}
+#cardbox .continar{
+  color: rgba(16, 16, 16, 1);
+
+font-family: Work Sans;
+font-size: 25px;
+font-weight: 700;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: center;
+}
+#cardbox .sub{
+  opacity: 0.6;
+  color: rgba(16, 16, 16, 1);
+font-family: Work Sans;
+font-size: 18px;
+font-weight: 500;
+line-height: 16px;
+letter-spacing: 0%;
+text-align: center;
+}
+/* #cardbox .info{
+
+} */
+.card-continar{
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.card{
+  max-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.card .img-box{
+  width: 250px;
+}
+.card .img-box img{
+  width: 100%;
+}
+.card .shop{
+  background-color: aqua;
+  padding: 10px 18px 10px 18px;
+  border-radius: 8px;
+background: rgba(82, 195, 3, 0.15);
+}
+#cardbox .continar .hed2{
+  color: rgba(16, 16, 16, 1);
+font-family: Work Sans;
+font-size: 48px;
+font-weight: 700;
+line-height: 64px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+
+/* body {
+    margin: 0;
+    font-family: Arial, sans-serif; */
+
+
+.food-card {
+    display: flex;
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    background: #fff;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+}
+
+.food-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.food-left {
+    flex: 1;
+}
+
+.food-right {
+    flex: 1;
+    padding: 40px;
+    text-align: center;
+}
+
+.food-right h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #333;
+}
+
+.food-right .sub {
+    color: #777;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+.follow {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #444;
+}
+
+.social-icons img {
+    width: 32px;
+    height: 32px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .food-card {
+        flex-direction: column;
+    }
+    
+    .food-right {
+        padding: 20px;
+    }
+}
+#newsletter{
+  background-image: url(../assets/social-bg.png);
+background-repeat: no-repeat;
+margin-top: 20px;
+background-size: cover;
+/* image 2 */
+width: 800pxpx;
+height: 300px;
+}
+#newsletter .hed{
+  text-align: center;
+  padding: 80px 0 80px 0;
+}
+h1{
+  text-align: center;
+}
+
+.social-icons img {
+    width: 32px;
+    height: 32px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+#newsletter .social-icons{
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+
+
+
